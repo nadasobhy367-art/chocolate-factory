@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شوكولا لافين | مصنع شوكولاتة فاخرة</title>
+  <meta name="description" content="واجهة موقع مصنع شوكولاتة فاخر يعرض المنتجات، مراحل التصنيع، وخدمة الطلبات الخاصة.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="شوكولا لافين">
+        <span class="brand-mark">L</span>
+        <span>
+          <strong>شوكولا لافين</strong>
+          <small>مصنع شوكولاتة فاخرة</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="روابط الموقع">
+        <a href="#products">المنتجات</a>
+        <a href="#factory">المصنع</a>
+        <a href="#process">التصنيع</a>
+        <a href="#custom">طلبات خاصة</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+
+      <button class="cart-button" type="button" aria-label="فتح السلة">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-media" role="img" aria-label="قطع شوكولاتة فاخرة داخل مصنع شوكولاتة"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">من حبوب الكاكاو إلى علبة الهدية</p>
+        <h1>شوكولا لافين</h1>
+        <p class="hero-copy">مصنع شوكولاتة عربي يقدم ألواحًا فاخرة، بوكسات هدايا، وطلبات مخصصة للفنادق والمناسبات والمتاجر.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#products">تصفح المنتجات</a>
+          <a class="btn ghost" href="#custom">اطلب تصميم خاص</a>
+        </div>
+      </div>
+      <div class="hero-strip" aria-label="مؤشرات المصنع">
+        <div>
+          <strong>31+</strong>
+          <span>سنة خبرة</span>
+        </div>
+        <div>
+          <strong>48</strong>
+          <span>وصفة إنتاج</span>
+        </div>
+        <div>
+          <strong>12K</strong>
+          <span>طلب سنوي</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro section-pad" id="factory">
+      <div class="container intro-grid">
+        <div>
+          <p class="section-kicker">داخل المصنع</p>
+          <h2>إنتاج يومي بمعايير نظافة وجودة واضحة</h2>
+        </div>
+        <p>نختار حبوب الكاكاو بعناية، نحمصها بدرجات محسوبة، ثم نمزجها مع المكسرات والفواكه المجففة والتوابل الطبيعية لإنتاج شوكولاتة تصلح للبيع المباشر والهدايا وتوريدات الأعمال.</p>
+      </div>
+    </section>
+
+    <section class="products section-pad" id="products">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">كتالوج المصنع</p>
+            <h2>منتجات جاهزة للطلب</h2>
+          </div>
+          <div class="filters" aria-label="تصفية المنتجات">
+            <button class="filter active" type="button" data-filter="all">الكل</button>
+            <button class="filter" type="button" data-filter="bars">ألواح</button>
+            <button class="filter" type="button" data-filter="boxes">هدايا</button>
+            <button class="filter" type="button" data-filter="drinks">مشروبات</button>
+          </div>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card" data-category="bars">
+            <img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=900&q=80" alt="لوح شوكولاتة داكنة">
+            <div class="product-body">
+              <span class="tag">الأكثر طلبًا</span>
+              <h3>لوح دارك 72%</h3>
+              <p>كاكاو غني مع لمسة فانيليا طبيعية، مناسب لمحبي الطعم العميق.</p>
+              <div class="product-meta">
+                <strong>95 ج.م</strong>
+                <button type="button" class="add-cart" data-name="لوح دارك 72%" data-price="95">إضافة</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="bars">
+            <img src="https://images.unsplash.com/photo-1548907040-4baa42d10919?auto=format&fit=crop&w=900&q=80" alt="شوكولاتة بالحليب والبندق">
+            <div class="product-body">
+              <span class="tag">مكسرات</span>
+              <h3>حليب وبندق</h3>
+              <p>شوكولاتة ناعمة مع بندق محمص وتغليف عملي للبيع اليومي.</p>
+              <div class="product-meta">
+                <strong>110 ج.م</strong>
+                <button type="button" class="add-cart" data-name="حليب وبندق" data-price="110">إضافة</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="boxes">
+            <img src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&w=900&q=80" alt="بوكس هدايا شوكولاتة">
+            <div class="product-body">
+              <span class="tag">هدايا</span>
+              <h3>بوكس لافين 24 قطعة</h3>
+              <p>تشكيلة برالين، كراميل، فستق، وقهوة بتغليف هدايا أنيق.</p>
+              <div class="product-meta">
+                <strong>420 ج.م</strong>
+                <button type="button" class="add-cart" data-name="بوكس لافين 24 قطعة" data-price="420">إضافة</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="boxes">
+            <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=900&q=80" alt="قطع شوكولاتة فاخرة">
+            <div class="product-body">
+              <span class="tag">فاخر</span>
+              <h3>ترافل كاكاو</h3>
+              <p>قطع ترافل مغطاة ببودرة كاكاو خام، مناسبة للمناسبات والضيافة.</p>
+              <div class="product-meta">
+                <strong>180 ج.م</strong>
+                <button type="button" class="add-cart" data-name="ترافل كاكاو" data-price="180">إضافة</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="drinks">
+            <img src="https://images.unsplash.com/photo-1517578239113-b03992dcdd25?auto=format&fit=crop&w=900&q=80" alt="مشروب شوكولاتة ساخنة">
+            <div class="product-body">
+              <span class="tag">شتوي</span>
+              <h3>بودرة شوكولاتة ساخنة</h3>
+              <p>خليط كاكاو وسكر خفيف يصلح للكافيهات والاستخدام المنزلي.</p>
+              <div class="product-meta">
+                <strong>140 ج.م</strong>
+                <button type="button" class="add-cart" data-name="بودرة شوكولاتة ساخنة" data-price="140">إضافة</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="boxes">
+            <img src="https://images.unsplash.com/photo-1582176604856-e824b4736522?auto=format&fit=crop&w=900&q=80" alt="علبة شوكولاتة للمناسبات">
+            <div class="product-body">
+              <span class="tag">مناسبات</span>
+              <h3>علبة مناسبات مخصصة</h3>
+              <p>اختيار الطعم، اللون، الكارت، والشعار حسب هوية المناسبة.</p>
+              <div class="product-meta">
+                <strong>من 650 ج.م</strong>
+                <button type="button" class="add-cart" data-name="علبة مناسبات مخصصة" data-price="650">إضافة</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section-pad" id="process">
+      <div class="container">
+        <div class="section-head compact">
+          <div>
+            <p class="section-kicker">خط الإنتاج</p>
+            <h2>رحلة الشوكولاتة داخل لافين</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="step">
+            <span>01</span>
+            <h3>فرز الكاكاو</h3>
+            <p>اختيار الحبوب حسب اللون والرائحة ونسبة الرطوبة.</p>
+          </div>
+          <div class="step">
+            <span>02</span>
+            <h3>تحميص وطحن</h3>
+            <p>تحميص دقيق ثم طحن طويل للوصول لقوام ناعم.</p>
+          </div>
+          <div class="step">
+            <span>03</span>
+            <h3>مزج الوصفات</h3>
+            <p>إضافة الحليب، السكر، المكسرات، أو الحشوات حسب المنتج.</p>
+          </div>
+          <div class="step">
+            <span>04</span>
+            <h3>تشكيل وتغليف</h3>
+            <p>تبريد مضبوط ثم تغليف يحافظ على اللمعان والطعم.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="custom section-pad" id="custom">
+      <div class="container custom-grid">
+        <div class="custom-image" role="img" aria-label="تغليف شوكولاتة مخصص"></div>
+        <div class="custom-content">
+          <p class="section-kicker">طلبات خاصة</p>
+          <h2>تصنيع للمتاجر والشركات والمناسبات</h2>
+          <p>واجهة الطلب هنا Frontend فقط، لكنها تعرض تجربة واضحة للعميل: اختيار نوع الطلب، الكمية، وبيانات التواصل قبل ربطها لاحقًا بأي نظام إرسال أو لوحة إدارة.</p>
+          <div class="service-list">
+            <span>شعار على التغليف</span>
+            <span>بوكسات زفاف</span>
+            <span>توريد كافيهات</span>
+            <span>تشكيلات موسمية</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="section-kicker">احجز طلبك</p>
+          <h2>اطلب معاينة أو عرض سعر</h2>
+          <p class="muted">البيانات تظهر كتأكيد داخل الصفحة فقط لأن المشروع Frontend، وجاهزة للربط لاحقًا بخدمة إرسال.</p>
+
+          <div class="contact-cards">
+            <div>
+              <strong>المعرض</strong>
+              <span>القاهرة الجديدة، شارع التسعين</span>
+            </div>
+            <div>
+              <strong>المواعيد</strong>
+              <span>يوميًا من 10 ص إلى 10 م</span>
+            </div>
+            <div>
+              <strong>الهاتف</strong>
+              <span>0100 555 7266</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <label>
+            الاسم
+            <input type="text" name="name" placeholder="اكتبي الاسم" required>
+          </label>
+          <label>
+            رقم الهاتف
+            <input type="tel" name="phone" placeholder="01xxxxxxxxx" required>
+          </label>
+          <label>
+            نوع الطلب
+            <select name="type" required>
+              <option value="">اختاري نوع الطلب</option>
+              <option>طلب منتجات جاهزة</option>
+              <option>بوكسات هدايا</option>
+              <option>توريد متجر أو كافيه</option>
+              <option>مناسبة خاصة</option>
+            </select>
+          </label>
+          <label>
+            تفاصيل الطلب
+            <textarea name="message" rows="4" placeholder="اكتبي الكمية أو المناسبة أو المنتجات المطلوبة" required></textarea>
+          </label>
+          <button class="btn primary full" type="submit">إرسال الطلب</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-panel" aria-hidden="true">
+    <div class="cart-head">
+      <h2>السلة</h2>
+      <button class="close-cart" type="button" aria-label="إغلاق السلة">×</button>
+    </div>
+    <div class="cart-items"></div>
+    <div class="cart-empty">السلة فارغة حاليًا</div>
+    <div class="cart-footer">
+      <div>
+        <span>الإجمالي</span>
+        <strong class="cart-total">0 ج.م</strong>
+      </div>
+      <button class="btn primary full checkout" type="button">تأكيد الطلب</button>
+    </div>
+  </aside>
+  <div class="scrim"></div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#top">
+          <span class="brand-mark">L</span>
+          <span>
+            <strong>شوكولا لافين</strong>
+            <small>مصنع شوكولاتة فاخرة</small>
+          </span>
+        </a>
+        <p>واجهة Frontend حديثة لمصنع شوكولاتة، قابلة للتطوير إلى متجر كامل أو موقع تعريفي رسمي.</p>
+      </div>
+      <div>
+        <h3>روابط</h3>
+        <a href="#products">المنتجات</a>
+        <a href="#factory">عن المصنع</a>
+        <a href="#contact">تواصل</a>
+      </div>
+      <div>
+        <h3>منتجات</h3>
+        <a href="#products">ألواح الشوكولاتة</a>
+        <a href="#products">بوكسات الهدايا</a>
+        <a href="#custom">طلبات مخصصة</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 شوكولا لافين. جميع الحقوق محفوظة.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
